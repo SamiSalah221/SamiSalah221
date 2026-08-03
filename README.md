@@ -35,6 +35,6 @@ Founder and software engineer of a live, profitable e-commerce business selling 
 ## Links
 
 - [Printproof live demo](https://samisalah221.github.io/3mf-to-glb/)
-- [LinkedIn](https://www.linkedin.com/in/YOUR-HANDLE)
-- [Tshkeel Labs](https://YOUR-TSHKEEL-URL)
+- [LinkedIn](https://www.linkedin.com/in/sami-salah98/)
+- [Tshkeel Labs](https://samisalah221.github.io/tshkeellabs/)
 - sksalah@asu.edu
